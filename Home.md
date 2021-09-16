@@ -1,5 +1,7 @@
 Here's what you need to do to Distribute something
 
+First, do your research on how to do the thing you want to do from the command line.
+
 1) How splittable is the thing you ultimately want to do? If not very, is this even a good idea?
 2) Make or find a Docker of the thing you want to Distribute- CellProfiler, Fiji, CellPose, whatever. 
 3) Figure out how to make it do what you want at the command line. What parameters do you need to give it? What is generic to how you like to run the application and what is different for each job?
