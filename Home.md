@@ -5,6 +5,7 @@ Here's what you need to do to Distribute something
 3) Figure out how to make it do what you want at the command line. What parameters do you need to give it? What is generic to how you like to run the application and what is different for each job?
 
 Once you're ready to get started
+
 4) Edit config.py - you may not need to change this at all, unless you have a high-level variable you want to be able to add, or if you want to remove something already there (like the check for if things are done)
 5) Edit exampleJob.json - what do you need to pass in and what is always true for a given run vs variable for each job?
 6) Edit run.py - make the section on submitting jobs match your job file, and the section on the task definitions have your extra (or removed) things from the config file
