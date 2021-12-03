@@ -9,8 +9,8 @@ First, do your research on how to do the thing you want to do from the command l
 Once you're ready to get started
 
 4) Edit config.py - you may not need to change this at all, unless you have a high-level variable you want to be able to add, or if you want to remove something already there (like the check for if things are done)
-5) Edit exampleJob.json - what do you need to pass in and what is always true for a given run vs variable for each job?
-6) Edit run.py - make the section on submitting jobs match your job file, and the section on the task definitions have your extra (or removed) things from the config file
+5) Edit run.py - make the section on the task definitions have your extra (or removed) things from the config file
+6) Edit exampleJob.json - what do you need to pass in and what is always true for a given run vs variable for each job?
 7) Edit generic-function.py - need to parse the input message, create the call command, and figure out how to determine if it succeeded or failed. This is the only kind-of-hard part.
 8) Edit the Dockerfile - start from the correct container from step 1, otherwise nothing unless you want to add something to the Docker container that isn't in your container already (like downloading plugins or a script)
 9) Edit the Makefile - correct the username, project name, and tag
